@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "apis": [
+    {
+      "identifier": "idosell",
+      "source": "@idosell/v6.0#8nemy11cmdfx0eh3",
+      "integrity": "sha512-eox3Hkd/RJ6TCyGEjVgkkopVqVZScNzZ3l1XWcXhF9IsUA05aaE1UMh/qzIQBRc8X3VFamxoHCWUfuHwQnQ9ow==",
+      "installerVersion": "6.1.3"
+    }
+  ]
+}
